@@ -1,0 +1,28 @@
+<table align="center"><tr><td align="center" width="9999">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWXVWPcOcRBM-8yqNcQbD82XlSC9lne4sKAWm0Y96EzjPNXOCR4g" align="center" width="150" alt="Project icon">
+
+# Lisa API
+
+[![Generic badge](https://img.shields.io/badge/level-backend-black.svg)]()
+
+API docs and guides
+
+</td></tr></table>
+
+[Lisa]() (homenagem à fantástica personagem de Matt Groening) é uma API de propósito geral.
+
+A princípio serve de backend para bots.
+
+* Arquitetura
+    - `to-do`
+* Serviços:
+    - ABP
+        * Sobre a aplicação
+        * Arquitetura da aplicação
+        * Referências de comandos da aplicação
+
+
+| Data       | Nome           | Descrição                 | Versão do documento |
+|------------|----------------|---------------------------|---------------------|
+| 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
