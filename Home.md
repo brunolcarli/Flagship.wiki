@@ -10,7 +10,7 @@ API docs and guides
 
 </td></tr></table>
 
-[Lisa]() (homenagem à fantástica personagem de Matt Groening) é uma API de propósito geral.
+[Lisa](https://en.wikipedia.org/wiki/Lisa_Simpson) (homenagem à fantástica personagem de Matt Groening) é uma API de propósito geral.
 
 A princípio serve de backend para bots.
 
