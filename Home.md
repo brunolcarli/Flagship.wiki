@@ -22,7 +22,7 @@ A princípio serve de backend para bots.
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
         * Referências de comandos da aplicação
             - [Consultar insígnias da liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-Ins%C3%ADgnias)
-            - Criar uma insígnia para a liga
+            - [Criar uma insígnia para a liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Criando-uma-ins%C3%ADgnia)
             - Consultar Treinadores da Liga
             - Registrar um Treinador
             - Adicionar uma insígnia à um Treinador
