@@ -30,7 +30,7 @@ A princípio serve de backend para bots.
             - [Registrar um Líder](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-um-l%C3%ADder-na-liga)
             - [Consultar batalhas](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-batalhas)
             - [Registrar uma batalha](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-uma-batalha)
-            - Consultar Quotes
+            - [Consultar Quotes](https://github.com/brunolcarli/Lisa/wiki/ABP-consultar-quotes)
             - Registrar um Quote
     - R2D2
         * Sobre a aplicação
