@@ -38,6 +38,8 @@ A princípio serve de backend para bots.
         * Referências de comandos da aplicação
 
 
+## Wiki Changelog
+
 | Data       | Nome           | Descrição                 | Versão do documento |
 |------------|----------------|---------------------------|---------------------|
 | 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
