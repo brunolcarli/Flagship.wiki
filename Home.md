@@ -14,19 +14,19 @@ API docs and guides
 
 A princípio serve de backend para bots.
 
-* Arquitetura
+* **Arquitetura**:
     - `to-do`
-* Serviços:
-    - ABP
+* **Serviços**:
+    - **ABP**:
         * [Sobre a aplicação](https://github.com/brunolcarli/Lisa/wiki/About-ABP)
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
-        * Referências de comandos da aplicação
+        * **Referências de comandos da aplicação**:
             - [Consultar insígnias da liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-Ins%C3%ADgnias)
             - [Criar uma insígnia para a liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Criando-uma-ins%C3%ADgnia)
             - [Consultar Treinadores da Liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-Treinadores)
             - [Registrar um Treinador](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrando-um-treinador-na-liga)
             - [Adicionar uma insígnia à um Treinador](https://github.com/brunolcarli/Lisa/wiki/ABP-Adicionar-ins%C3%ADgnia-%C3%A0-um-treinador)
-            - Consultar Líderes da Liga
+            - [Consultar Líderes da Liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-l%C3%ADderes-da-liga)
             - Registrar um Líder
             - Consultar batalhas
             - Registrar uma batalha
