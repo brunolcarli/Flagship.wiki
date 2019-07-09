@@ -18,7 +18,7 @@ A princípio serve de backend para bots.
     - `to-do`
 * Serviços:
     - ABP
-        * Sobre a aplicação
+        * [Sobre a aplicação](https://github.com/brunolcarli/Lisa/wiki/About-ABP)
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
         * Referências de comandos da aplicação
     - R2D2
