@@ -21,3 +21,10 @@ As insígnias da liga são:
 - DRAGON
 - PSYCHIC
 
+## Objetivos da aplicação
+
+Esta aplicação pretende, como serviço, armazenar dados da liga ABP, como Treinadores cadsatrados, Líderes cadastrados, registros de batalhas, etc.
+
+A API fornece a base de dados para armazenamento de informações da aplicação, que será acessada por um [BOT](https://github.com/brunolcarli/Oak-Discord-Bot) através da interface do Discord, cujo receberá os inputs dos usuários pela interface do prórpio Discord, realizando as requisições para a API e retornando a resposta para a interface.
+
+A API ainda permite que outras interfaces possam vir a realizar requisições, no caso de uma interface de administração, website, aplicação móvel, etc. poderá estar consumindo dados da API.
