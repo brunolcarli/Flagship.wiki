@@ -31,7 +31,7 @@ A princípio serve de backend para bots.
             - [Consultar batalhas](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-batalhas)
             - [Registrar uma batalha](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-uma-batalha)
             - [Consultar Quotes](https://github.com/brunolcarli/Lisa/wiki/ABP-consultar-quotes)
-            - Registrar um Quote
+            - [Registrar um Quote](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-um-quote)
     - R2D2
         * Sobre a aplicação
         * Arquitetura da aplicação
