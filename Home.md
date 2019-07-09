@@ -21,8 +21,15 @@ A princípio serve de backend para bots.
         * Sobre a aplicação
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
         * Referências de comandos da aplicação
+    - R2D2
+        * Sobre a aplicação
+        * Arquitetura da aplicação
+        * Referências de comandos da aplicação
+
+
 
 
 | Data       | Nome           | Descrição                 | Versão do documento |
 |------------|----------------|---------------------------|---------------------|
 | 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
+| 09/07/2019 | Bruno L. Carli | Adiciona R2D2 como serviço anexado. | 0.1                 |
