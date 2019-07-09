@@ -21,6 +21,17 @@ A princípio serve de backend para bots.
         * [Sobre a aplicação](https://github.com/brunolcarli/Lisa/wiki/About-ABP)
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
         * Referências de comandos da aplicação
+            - Consultar insígnias da liga
+            - Criar uma insígnia para a liga
+            - Consultar Treinadores da Liga
+            - Registrar um Treinador
+            - Adicionar uma insígnia à um Treinador
+            - Consultar Líderes da Liga
+            - Registrar um Líder
+            - Consultar batalhas
+            - Registrar uma batalha
+            - Consultar Quotes
+            - Registrar um Quote
     - R2D2
         * Sobre a aplicação
         * Arquitetura da aplicação
@@ -32,4 +43,4 @@ A princípio serve de backend para bots.
 | Data       | Nome           | Descrição                 | Versão do documento |
 |------------|----------------|---------------------------|---------------------|
 | 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
-| 09/07/2019 | Bruno L. Carli | Adiciona R2D2 como serviço anexado. | 0.1                 |
+| 09/07/2019 | Bruno L. Carli | Adiciona R2D2 como serviço anexado. Adiciona informações dobre o serviço ABP. | 0.1                 |
