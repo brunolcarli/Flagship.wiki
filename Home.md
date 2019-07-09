@@ -24,7 +24,7 @@ A princípio serve de backend para bots.
             - [Consultar insígnias da liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-Ins%C3%ADgnias)
             - [Criar uma insígnia para a liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Criando-uma-ins%C3%ADgnia)
             - [Consultar Treinadores da Liga](https://github.com/brunolcarli/Lisa/wiki/ABP-Consultar-Treinadores)
-            - Registrar um Treinador
+            - [Registrar um Treinador](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrando-um-treinador-na-liga)
             - Adicionar uma insígnia à um Treinador
             - Consultar Líderes da Liga
             - Registrar um Líder
