@@ -18,7 +18,7 @@ Exemplo:
 mutation createLeader{
   createLeader(input:{
     nickname: "Lt. Surge",
-		pokemonType: ELECTRIC
+    pokemonType: ELECTRIC
     role: GYM_LEADER
   }){
     leader{
