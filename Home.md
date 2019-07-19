@@ -36,6 +36,10 @@ A princípio serve de backend para bots.
         * Sobre a aplicação
         * Arquitetura da aplicação
         * Referências de comandos da aplicação
+    - Gomez
+        * Sobre a aplicação
+        * Arquitetura da aplicação
+        * Referências de comandos da aplicação
 
 
 ## Wiki Changelog
