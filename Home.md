@@ -37,7 +37,7 @@ A princípio serve de backend para bots.
         * Arquitetura da aplicação
         * Referências de comandos da aplicação
     - **[Gomez](https://github.com/brunolcarli/Gomez)**
-        * Sobre a aplicação
+        * [Sobre a aplicação](https://github.com/brunolcarli/Lisa/wiki/About-Gomez)
         * Arquitetura da aplicação
         * Referências de comandos da aplicação
 
@@ -48,3 +48,4 @@ A princípio serve de backend para bots.
 |------------|----------------|---------------------------|---------------------|
 | 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
 | 09/07/2019 | Bruno L. Carli | Adiciona R2D2 como serviço anexado. Adiciona informações sobre o serviço ABP. | 0.1                 |
+| 19/07/2019 | Bruno L. Carli | Adiciona Gomez como serviço anexado | 0.2                 |
