@@ -17,7 +17,7 @@ A princípio serve de backend para bots.
 * **Arquitetura**:
     - `to-do`
 * **Serviços**:
-    - **ABP**:
+    - **[ABP](https://github.com/brunolcarli/Oak-Discord-Bot)**:
         * [Sobre a aplicação](https://github.com/brunolcarli/Lisa/wiki/About-ABP)
         * [Arquitetura da aplicação](https://github.com/brunolcarli/Lisa/wiki/ABP---Arquitetura)
         * **Referências de comandos da aplicação**:
@@ -32,11 +32,11 @@ A princípio serve de backend para bots.
             - [Registrar uma batalha](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-uma-batalha)
             - [Consultar Quotes](https://github.com/brunolcarli/Lisa/wiki/ABP-consultar-quotes)
             - [Registrar um Quote](https://github.com/brunolcarli/Lisa/wiki/ABP-Registrar-um-quote)
-    - R2D2
+    - **[R2D2](https://github.com/brunolcarli/R2D2)**:
         * Sobre a aplicação
         * Arquitetura da aplicação
         * Referências de comandos da aplicação
-    - Gomez
+    - **[Gomez](https://github.com/brunolcarli/Gomez)**
         * Sobre a aplicação
         * Arquitetura da aplicação
         * Referências de comandos da aplicação
