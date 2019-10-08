@@ -1,8 +1,8 @@
 <table align="center"><tr><td align="center" width="9999">
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWXVWPcOcRBM-8yqNcQbD82XlSC9lne4sKAWm0Y96EzjPNXOCR4g" align="center" width="150" alt="Project icon">
+<img src="https://media.giphy.com/media/gogrevLwQg6c0/giphy.gif" align="center" width="300" alt="Project icon">
 
-# Lisa API
+# Star Destroyer API
 
 [![Generic badge](https://img.shields.io/badge/level-backend-black.svg)]()
 
@@ -10,9 +10,7 @@ API docs and guides
 
 </td></tr></table>
 
-[Lisa](https://en.wikipedia.org/wiki/Lisa_Simpson) (homenagem à fantástica personagem de Matt Groening) é uma API de propósito geral.
-
-A princípio serve de backend para bots.
+[Star Destroyer](https://en.wikipedia.org/wiki/Star_Destroyer) (homenagem às fantásticas espaçonaves de Star Wars) é uma API que ostenta o backend para bots em execução, realizando procedimentos para armazenamento de informações enviadas pelos bots.
 
 * **Arquitetura**:
     - `to-do`
@@ -49,3 +47,4 @@ A princípio serve de backend para bots.
 | 24/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0                 |
 | 09/07/2019 | Bruno L. Carli | Adiciona R2D2 como serviço anexado. Adiciona informações sobre o serviço ABP. | 0.1                 |
 | 19/07/2019 | Bruno L. Carli | Adiciona Gomez como serviço anexado | 0.2                 |
+| 08/10/2019 | Bruno L. Carli | Renomeia repositorio para Start Destroyer | 0.3                 |
