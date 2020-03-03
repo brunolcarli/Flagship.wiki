@@ -19,15 +19,15 @@ API docs and guides
         * [Sobre a aplicação](https://github.com/brunolcarli/star-destroyer/wiki/About-ABP)
         * [Arquitetura da aplicação](https://github.com/brunolcarli/star-destroyer/wiki/ABP---Arquitetura)
         * **Referências de comandos da aplicação**:
-            - [Consultar insígnias da liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-Ins%C3%ADgnias)
-            - [Criar uma insígnia para a liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Criando-uma-ins%C3%ADgnia)
-            - [Consultar Treinadores da Liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-Treinadores)
-            - [Registrar um Treinador](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrando-um-treinador-na-liga)
-            - [Adicionar uma insígnia à um Treinador](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Adicionar-ins%C3%ADgnia-%C3%A0-um-treinador)
-            - [Consultar Líderes da Liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-l%C3%ADderes-da-liga)
-            - [Registrar um Líder](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrar-um-l%C3%ADder-na-liga)
-            - [Consultar batalhas](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-batalhas)
-            - [Registrar uma batalha](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrar-uma-batalha)
+            - ~~[Consultar insígnias da liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-Ins%C3%ADgnias)~~
+            - ~~[Criar uma insígnia para a liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Criando-uma-ins%C3%ADgnia)~~
+            - ~~[Consultar Treinadores da Liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-Treinadores)~~
+            - ~~[Registrar um Treinador](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrando-um-treinador-na-liga)~~
+            - ~~[Adicionar uma insígnia à um Treinador](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Adicionar-ins%C3%ADgnia-%C3%A0-um-treinador)~~
+            - ~~[Consultar Líderes da Liga](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-l%C3%ADderes-da-liga)~~
+            - ~~[Registrar um Líder](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrar-um-l%C3%ADder-na-liga)~~
+            - ~~[Consultar batalhas](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Consultar-batalhas)~~
+            - ~~[Registrar uma batalha](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrar-uma-batalha)~~
             - [Consultar Quotes](https://github.com/brunolcarli/star-destroyer/wiki/ABP-consultar-quotes)
             - [Registrar um Quote](https://github.com/brunolcarli/star-destroyer/wiki/ABP-Registrar-um-quote)
     - **[R2D2](https://github.com/brunolcarli/R2D2)**:
